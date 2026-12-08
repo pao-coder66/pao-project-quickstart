@@ -4,15 +4,7 @@
 
 ## 1. 安装
 
-clone 到 Agent 技能目录（目录名与 SKILL.md 中 `name` 一致），新会话生效：
-
-```bash
-# QwenWork
-git clone https://github.com/pao-coder66/pao-project-quickstart.git ~/.qwenworkcn/skills/pao-project-quickstart
-
-# Claude Code
-git clone https://github.com/pao-coder66/pao-project-quickstart.git ~/.claude/skills/pao-project-quickstart
-```
+把本页链接发给你的 AI Agent，说「帮我安装这个 skill」即可，Agent 会 clone 到你的技能目录（目录名与 SKILL.md 中 `name` 一致），新会话生效。
 
 纯 prompt 驱动，无脚本、无额外依赖。
 
